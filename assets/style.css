@@ -116,7 +116,7 @@ a.tk:hover .menubar.mini .tucked { margin-right: -9px; }
 .spec div:last-child { border: 0; }
 .spec b { display: block; font-weight: 600; font-size: 17px; margin-top: 1px; }
 .txt h3, .notes h3 { font-size: 22px; margin: 6px 0 8px; }
-.notes ul { margin: 0; padding: 0 0 0 18px; color: var(--muted); max-width: 820px; }
+.notes ul, .notes ol { margin: 0; padding: 0 0 0 18px; color: var(--muted); max-width: 820px; }
 .notes li { margin-bottom: 8px; padding-left: 4px; }
 .notes li:last-child { margin-bottom: 0; }
 .notes li::marker { color: var(--dim); }
