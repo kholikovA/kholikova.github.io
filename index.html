@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdullah Kholikov</title>
+<meta name="description" content="Abdullah Kholikov. Products, businesses and free tools I build.">
+<meta property="og:title" content="Abdullah Kholikov">
+<meta property="og:description" content="Products, businesses and free tools I build.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial,sans-serif' font-size='17' font-weight='700' text-anchor='middle' fill='%23fff'%3EA%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #fafaf8;
+    --text: #16161a;
+    --muted: #6b6b76;
+    --line: #e4e4de;
+    --card: #ffffff;
+    --live-bg: #e3f5e9;
+    --live-text: #17663a;
+    --building-bg: #fdf0d5;
+    --building-text: #8a5a00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111113;
+      --text: #ededf0;
+      --muted: #9a9aa6;
+      --line: #2a2a30;
+      --card: #19191d;
+      --live-bg: #14321f;
+      --live-text: #7fdca2;
+      --building-bg: #3a2c0a;
+      --building-text: #f0c060;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.55;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 88px 24px 64px;
+  }
+  h1 {
+    font-size: 40px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin: 0 0 16px;
+  }
+  .intro { font-size: 19px; margin: 0 0 20px; }
+  .now {
+    margin: 0;
+    padding-left: 14px;
+    border-left: 3px solid var(--text);
+    color: var(--muted);
+  }
+  .now strong { color: var(--text); }
+  h2 {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 56px 0 14px;
+  }
+  ul { list-style: none; margin: 0; padding: 0; }
+  .projects li + li { margin-top: 12px; }
+  .project {
+    display: block;
+    padding: 18px 20px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    color: inherit;
+    text-decoration: none;
+  }
+  a.project { transition: border-color 0.15s, transform 0.15s; }
+  a.project:hover { border-color: var(--text); transform: translateY(-1px); }
+  .project-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .project-name { font-size: 18px; font-weight: 650; }
+  .status {
+    flex: none;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+  .status.live { background: var(--live-bg); color: var(--live-text); }
+  .status.building { background: var(--building-bg); color: var(--building-text); }
+  .project p { margin: 6px 0 0; color: var(--muted); }
+  .project .where { font-size: 14px; margin-top: 10px; color: var(--text); }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .links a {
+    display: inline-block;
+    padding: 9px 16px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--card);
+    color: inherit;
+    text-decoration: none;
+    font-weight: 550;
+    font-size: 15px;
+  }
+  .links a:hover { border-color: var(--text); }
+  a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+  footer { margin-top: 72px; color: var(--muted); font-size: 14px; }
+  @media (max-width: 480px) {
+    main { padding-top: 56px; }
+    h1 { font-size: 32px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    a.project { transition: none; }
+    a.project:hover { transform: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Abdullah Kholikov</h1>
+    <p class="intro">I build products and small tools, usually for myself first. This is where they live.</p>
+    <p class="now"><strong>Now:</strong> building PrepTen and Tuck.</p>
+  </header>
+
+  <section aria-labelledby="projects-title">
+    <h2 id="projects-title">Projects</h2>
+    <ul class="projects">
+      <li>
+        <a class="project" href="https://prepten.com">
+          <div class="project-head">
+            <span class="project-name">PrepTen</span>
+            <span class="status live">Live</span>
+          </div>
+          <p>An IELTS and SAT prep platform.</p>
+          <p class="where">prepten.com</p>
+        </a>
+      </li>
+      <li>
+        <a class="project" href="https://timer.prepten.com">
+          <div class="project-head">
+            <span class="project-name">Timer</span>
+            <span class="status live">Live</span>
+          </div>
+          <p>A free timer, stopwatch and focus timer. No login.</p>
+          <p class="where">timer.prepten.com</p>
+        </a>
+      </li>
+      <li>
+        <div class="project">
+          <div class="project-head">
+            <span class="project-name">Tuck</span>
+            <span class="status building">Building</span>
+          </div>
+          <p>A Mac app that hides menu bar icons you don't need to see.</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="links-title">
+    <h2 id="links-title">Find me</h2>
+    <div class="links">
+      <a href="https://github.com/kholikovA">GitHub</a>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
