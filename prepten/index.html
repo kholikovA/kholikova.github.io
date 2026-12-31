@@ -9,16 +9,16 @@
 <meta property="og:description" content="PrepTen: an IELTS and Digital SAT prep platform. What it is and how I built it.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kholikova.github.io/prepten/">
-<meta name="theme-color" content="#04050d">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.3' cy='.28' r='.9'%3E%3Cstop offset='0' stop-color='%23ddd4ff'/%3E%3Cstop offset='.55' stop-color='%236d4aff'/%3E%3Cstop offset='1' stop-color='%23150b3d'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%2304050d'/%3E%3Ccircle cx='16' cy='16' r='10' fill='url(%23g)'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#101010">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e9e5da'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial,sans-serif' font-size='19' font-weight='700' text-anchor='middle' fill='%23141413'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
-<canvas id="stars" aria-hidden="true"></canvas>
 <div class="wrap">
   <nav class="nav" aria-label="Main">
-    <a class="logo" href="/">abdullah<b>.</b></a>
-    <div class="nav-links m">
+    <a class="logo" href="/">Abdullah Kholikov</a>
+    <div class="nav-links">
       <a href="/#projects">Projects</a>
       <a href="/#find-me">Find me</a>
       <button class="kbd" type="button" data-palette aria-label="Open quick jump">⌘K</button>
@@ -26,39 +26,31 @@
   </nav>
 
   <main>
-    <header class="ph">
-      <div>
-        <a class="m crumb" href="/#projects">← All projects / 01</a>
-        <h1><span class="grad">PrepTen</span></h1>
-        <p class="lead">An IELTS and Digital SAT prep platform: timed tests, worked examples and lessons for the question types you miss.</p>
-        <div class="chips"><span class="live">● Live</span><span>Web</span><span>React · Supabase · Postgres</span><span>English · Uzbek · Russian</span></div>
-      </div>
-      <div class="big p-violet" aria-hidden="true"></div>
-    </header>
-
-    <section class="panel" aria-label="By the numbers">
-      <div class="m">By the numbers</div>
-      <div class="tiles">
-        <a class="tile" href="https://ielts.prepten.com"><span class="m">ielts.prepten.com</span><b>25</b><span>full IELTS Reading tests</span></a>
-        <a class="tile" href="https://sat.prepten.com"><span class="m">sat.prepten.com</span><b>6</b><span>full Digital SAT practice tests</span></a>
-        <a class="tile" href="https://sat.prepten.com"><span class="m">SAT Math</span><b>125</b><span>question types to master, one by one</span></a>
-      </div>
-    </section>
-    <div class="two">
-      <section class="panel">
-        <div class="m">IELTS</div>
+    <div class="grid">
+      <header class="t big s3 r2 pt">
+        <a class="back" href="/#projects">← All projects</a>
+        <h1>PrepTen</h1>
+        <p>An IELTS and Digital SAT prep platform: timed tests, worked examples and lessons for the question types you miss.</p>
+      </header>
+      <div class="t spec r2"><div><span class="lab">Status</span><b>Live</b></div><div><span class="lab">Platform</span><b>Web</b></div><div><span class="lab">Stack</span><b>React, Supabase, Postgres</b></div><div><span class="lab">Languages</span><b>English, Uzbek, Russian</b></div></div>
+      <a class="t num" href="https://ielts.prepten.com"><span class="lab">ielts.prepten.com</span><b class="end">25</b><span>full IELTS Reading tests</span></a>
+      <a class="t num" href="https://sat.prepten.com"><span class="lab">sat.prepten.com</span><b class="end">6</b><span>full Digital SAT practice tests</span></a>
+      <a class="t num" href="https://sat.prepten.com"><span class="lab">sat.prepten.com</span><b class="end">125</b><span>SAT Math question types</span></a>
+      <a class="t num" href="https://sat.prepten.com"><span class="lab">sat.prepten.com</span><b class="end">39</b><span>Reading and Writing question types</span></a>
+      <section class="t txt s2">
+        <span class="lab">IELTS</span>
         <h3>Practice that feels like the exam</h3>
         <p>Test screens modelled on the real computer-delivered exam, an AI Speaking examiner you talk to out loud, a checker for Task 2 essays and a band score calculator.</p>
       </section>
-      <section class="panel">
-        <div class="m">SAT</div>
+      <section class="t txt s2">
+        <span class="lab">SAT</span>
         <h3>Full tests and a path through every type</h3>
-        <p>Six full practice tests with adaptive second modules, a Math path of 125 question types and a Reading and Writing path of 39.</p>
+        <p>Six full practice tests with adaptive second modules, plus a path that takes you through every Math and Reading and Writing question type one at a time.</p>
       </section>
-      <section class="panel wide">
-        <div class="m">Build notes</div>
+      <section class="t notes s4">
+        <span class="lab">Build notes</span>
         <h3>What I learned building it</h3>
-        <ul class="notes">
+        <ul>
           <li>The Speaking examiner plays saved recordings for its scripted lines and only generates speech live for follow-up questions. That keeps the conversation fast.</li>
           <li>Practice screens follow the real exam's layout, so nothing on the screen is new on test day.</li>
           <li>It started as IELTS Wiz and became PrepTen in November 2026, with IELTS and SAT under one name.</li>
@@ -66,13 +58,21 @@
         </ul>
       </section>
     </div>
-    <div class="cta">
-      <div class="links"><a class="pill primary" href="https://prepten.com">Visit prepten.com</a></div>
-      <a class="pill" href="/timer/">Next: Timer →</a>
+    <div class="grid foot">
+      <a class="t cta primary s2" href="https://prepten.com">
+        <span class="lab">Visit</span>
+        <h3>prepten.com</h3>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="t cta s2" href="/timer/">
+        <span class="lab">Next project</span>
+        <h3>Timer</h3>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
     </div>
   </main>
-  <footer class="m">
-    <span>Abdullah Kholikov · Tashkent</span>
+  <footer>
+    <span>Abdullah Kholikov, Tashkent</span>
     <a href="https://github.com/kholikovA/kholikova.github.io">Source on GitHub</a>
   </footer>
 </div>

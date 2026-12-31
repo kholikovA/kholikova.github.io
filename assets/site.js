@@ -1,76 +1,24 @@
 (function () {
   var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---- star field ---- */
-  var canvas = document.getElementById('stars');
-  if (canvas) {
-    var ctx = canvas.getContext('2d');
-    var stars = [];
-    var seed = 7;
-    var rand = function () { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
-    for (var i = 0; i < 260; i++) {
-      stars.push({ x: rand(), y: rand(), r: rand() < 0.9 ? 0.7 : 1.5, a: 0.25 + rand() * 0.7, s: 0.4 + rand() * 1.6, p: rand() * 6.28, d: 0.3 + rand() * 0.7 });
-    }
-    var w = 0, h = 0;
-    var size = function () {
-      var dpr = Math.min(window.devicePixelRatio || 1, 2);
-      w = window.innerWidth; h = window.innerHeight;
-      canvas.width = w * dpr; canvas.height = h * dpr;
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  /* ---- home: Tashkent clock and the little timer ---- */
+  var local = document.getElementById('local');
+  if (local) {
+    var fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Tashkent', hour: '2-digit', minute: '2-digit', hour12: false });
+    var setLocal = function () {
+      var p = fmt.format(new Date()).split(':');
+      local.textContent = p[0] + ':' + p[1];
     };
-    var draw = function (t) {
-      ctx.clearRect(0, 0, w, h);
-      var shift = window.scrollY * 0.06;
-      for (var i = 0; i < stars.length; i++) {
-        var s = stars[i];
-        var y = ((s.y * h - shift * s.d) % h + h) % h;
-        var a = calm ? s.a : s.a * (0.6 + 0.4 * Math.sin(t / 1000 * s.s + s.p));
-        ctx.fillStyle = 'rgba(255,255,255,' + a.toFixed(3) + ')';
-        ctx.beginPath(); ctx.arc(s.x * w, y, s.r, 0, 6.3); ctx.fill();
-      }
-    };
-    size();
-    window.addEventListener('resize', function () { size(); draw(0); });
-    if (calm) {
-      draw(0);
-      window.addEventListener('scroll', function () { draw(0); }, { passive: true });
-    } else {
-      var last = 0;
-      var loop = function (t) {
-        if (t - last > 40 && !document.hidden) { draw(t); last = t; }
-        requestAnimationFrame(loop);
-      };
-      requestAnimationFrame(loop);
-    }
+    setLocal(); setInterval(setLocal, 10000);
   }
-
-  /* ---- orbiting projects (home) ---- */
-  var bodies = [].slice.call(document.querySelectorAll('[data-orbit]'));
-  if (bodies.length) {
-    var place = function (t) {
-      bodies.forEach(function (el) {
-        var o = el.getAttribute('data-orbit').split(',').map(Number); // rx, ry, start angle, seconds per lap
-        var ang = o[2] + (calm ? 0 : (t / 1000) * (6.283 / o[3]));
-        el.setAttribute('transform', 'translate(' + (240 + o[0] * Math.cos(ang)).toFixed(1) + ' ' + (220 + o[1] * Math.sin(ang)).toFixed(1) + ')');
-      });
-    };
-    place(0);
-    if (!calm) {
-      var paused = false;
-      var svg = bodies[0].ownerSVGElement;
-      svg.addEventListener('mouseenter', function () { paused = true; });
-      svg.addEventListener('mouseleave', function () { paused = false; });
-      svg.addEventListener('focusin', function () { paused = true; });
-      svg.addEventListener('focusout', function () { paused = false; });
-      var clock = 0, prev = null;
-      var spin = function (t) {
-        if (prev !== null && !paused) clock += t - prev;
-        prev = t;
-        place(clock);
-        requestAnimationFrame(spin);
-      };
-      requestAnimationFrame(spin);
-    }
+  var mini = document.getElementById('mini-timer');
+  if (mini && !calm) {
+    var miniLeft = 300;
+    setInterval(function () {
+      if (document.hidden) return;
+      miniLeft = miniLeft > 0 ? miniLeft - 1 : 300;
+      mini.textContent = String(Math.floor(miniLeft / 60)).padStart(2, '0') + ':' + String(miniLeft % 60).padStart(2, '0');
+    }, 1000);
   }
 
   /* ---- Tuck: menu bar demo ---- */

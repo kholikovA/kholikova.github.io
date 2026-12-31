@@ -9,100 +9,86 @@
 <meta property="og:description" content="Abdullah Kholikov. Products, businesses and free tools I build.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kholikova.github.io/">
-<meta name="theme-color" content="#04050d">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.3' cy='.28' r='.9'%3E%3Cstop offset='0' stop-color='%23ddd4ff'/%3E%3Cstop offset='.55' stop-color='%236d4aff'/%3E%3Cstop offset='1' stop-color='%23150b3d'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%2304050d'/%3E%3Ccircle cx='16' cy='16' r='10' fill='url(%23g)'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#101010">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e9e5da'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial,sans-serif' font-size='19' font-weight='700' text-anchor='middle' fill='%23141413'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
-<canvas id="stars" aria-hidden="true"></canvas>
 <div class="wrap">
   <nav class="nav" aria-label="Main">
-    <a class="logo" href="/">abdullah<b>.</b></a>
-    <div class="nav-links m">
+    <a class="logo" href="/">Abdullah Kholikov</a>
+    <div class="nav-links">
       <a href="/#projects">Projects</a>
       <a href="/#find-me">Find me</a>
       <button class="kbd" type="button" data-palette aria-label="Open quick jump">⌘K</button>
     </div>
   </nav>
 
-  <main>
-    <header class="hero">
-      <div>
-        <div class="m">Builder · Tashkent · 41.3° N 69.2° E</div>
-        <h1>Abdullah<br><span class="grad">Kholikov</span></h1>
-        <p class="lead">I build products and small tools, usually for myself first. This is where they live.</p>
-        <div class="now"><span class="pulse"></span>Now building PrepTen and Tuck</div>
-      </div>
-      <svg class="orbit" viewBox="-50 0 580 440" role="group" aria-label="My projects in orbit">
-        <defs>
-          <radialGradient id="sun"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#b3a6ff"/><stop offset="1" stop-color="#6d4aff" stop-opacity="0"/></radialGradient>
-        </defs>
-        <g fill="none" stroke="rgba(255,255,255,.16)">
-          <ellipse cx="240" cy="220" rx="96" ry="60"/><ellipse cx="240" cy="220" rx="160" ry="102"/><ellipse cx="240" cy="220" rx="226" ry="146"/>
-        </g>
-        <circle cx="240" cy="220" r="64" fill="url(#sun)"/><circle cx="240" cy="220" r="14" fill="#fff"/>
-      <a href="/prepten/" aria-label="PrepTen">
-        <g data-orbit="96,60,-0.55,38">
-          <circle r="26" fill="transparent"/>
-          <circle r="13" fill="#8b7bff"/>
-          <text x="21" y="5">PrepTen</text>
-        </g>
+  <main class="grid">
+      <header class="t hero s2 r2">
+        <h1>Abdullah<br>Kholikov</h1>
+        <p>I build products and small tools, usually for myself first. This is where they live.</p>
+      </header>
+      <a class="t pt s2" href="/prepten/" id="projects">
+        <span class="stat">Live</span>
+        <h3>PrepTen</h3>
+        <p>An IELTS and SAT prep platform.</p>
+        <div class="nums end">
+          <div><b>25</b><span>Reading tests</span></div>
+          <div><b>6</b><span>SAT tests</span></div>
+          <div><b>125</b><span>Math types</span></div>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
       </a>
-      <a href="/timer/" aria-label="Timer">
-        <g data-orbit="160,102,3.75,64">
-          <circle r="26" fill="transparent"/>
-          <circle r="10" fill="#4fd0ff"/>
-          <text x="18" y="5">Timer</text>
-        </g>
+      <a class="t" href="/timer/">
+        <span class="stat">Live</span>
+        <h3>Timer</h3>
+        <p>Free. No login.</p>
+        <div class="dig end" id="mini-timer" aria-hidden="true">05:00</div>
       </a>
-      <a href="/tuck/" aria-label="Tuck">
-        <g data-orbit="226,146,0.78,96">
-          <circle r="26" fill="transparent"/>
-          <circle r="16" fill="#ff7fcb"/>
-          <text x="24" y="5">Tuck</text>
-        </g>
+      <a class="t tk" href="/tuck/">
+        <span class="stat wip">Building</span>
+        <h3>Tuck</h3>
+        <p>Hides menu bar icons.</p>
+        <div class="menubar mini end" aria-hidden="true">
+          <div class="tucked"><svg viewBox="0 0 18 18"><circle cx="9" cy="9" r="7"/></svg><svg viewBox="0 0 18 18"><rect x="2.5" y="2.5" width="13" height="13" rx="3.5"/></svg><svg viewBox="0 0 18 18"><path d="M9 2.2 16.4 15H1.6z"/></svg><svg viewBox="0 0 18 18"><path d="M9 1.5 16.5 9 9 16.5 1.5 9z"/></svg></div>
+          <span class="arrow"><span>›</span></span>
+          <svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="13.4" r="1.4"/><path d="M4.8 9.8a6 6 0 0 1 8.4 0M2.2 7.1a9.7 9.7 0 0 1 13.6 0" fill="none" stroke="#efede8" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <span class="go" aria-hidden="true">→</span>
       </a>
-      </svg>
-    </header>
-
-    <section class="sec" id="projects" aria-labelledby="projects-title">
-      <div class="m">01 — Things I've launched</div>
-      <h2 id="projects-title">Projects in orbit</h2>
-      <div class="cards">
-        <a class="card" href="/prepten/">
-          <div class="planet p-violet"></div>
-          <h3>PrepTen</h3>
-          <p>An IELTS and SAT prep platform.</p>
-          <div class="foot m"><span class="live">● Live</span><span class="go">Open →</span></div>
-        </a>
-        <a class="card" href="/timer/">
-          <div class="planet p-cyan"></div>
-          <h3>Timer</h3>
-          <p>A free timer, stopwatch and focus timer. No login.</p>
-          <div class="foot m"><span class="live">● Live</span><span class="go">Open →</span></div>
-        </a>
-        <a class="card" href="/tuck/">
-          <div class="planet p-pink"></div>
-          <h3>Tuck</h3>
-          <p>A Mac app that hides menu bar icons you don't need to see.</p>
-          <div class="foot m"><span class="building">◐ Building</span><span class="go">Open →</span></div>
-        </a>
+      <div class="t now s2">
+        <span class="lab">Right now</span>
+        <h3>Building PrepTen and Tuck.</h3>
       </div>
-    </section>
-
-    <section class="sec" id="find-me" aria-labelledby="find-title">
-      <div class="m">02 — Signal</div>
-      <h2 id="find-title">Find me</h2>
-      <div class="links">
-        <a class="pill" href="https://t.me/abdullahsenglish">Telegram</a>
-        <a class="pill" href="https://www.instagram.com/abdullahsenglish/">Instagram</a>
-        <a class="pill" href="https://www.linkedin.com/in/abdulloh-kholikov/">LinkedIn</a>
-        <a class="pill" href="https://github.com/kholikovA">GitHub</a>
+      <a class="t soc" href="https://t.me/abdullahsenglish" id="find-me">
+        <span class="lab">Telegram</span>
+        <b>@abdullahsenglish</b>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="t soc" href="https://www.instagram.com/abdullahsenglish/">
+        <span class="lab">Instagram</span>
+        <b>@abdullahsenglish</b>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="t soc" href="https://www.linkedin.com/in/abdulloh-kholikov/">
+        <span class="lab">LinkedIn</span>
+        <b>abdulloh-kholikov</b>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="t soc" href="https://github.com/kholikovA">
+        <span class="lab">GitHub</span>
+        <b>kholikovA</b>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <div class="t loc s2">
+        <span class="lab">Time in Tashkent</span>
+        <b id="local">--:--</b>
       </div>
-    </section>
   </main>
-  <footer class="m">
-    <span>Abdullah Kholikov · Tashkent</span>
+  <footer>
+    <span>Abdullah Kholikov, Tashkent</span>
     <a href="https://github.com/kholikovA/kholikova.github.io">Source on GitHub</a>
   </footer>
 </div>
