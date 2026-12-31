@@ -21,7 +21,7 @@
     }, 1000);
   }
 
-  /* ---- Tuck: menu bar demo ---- */
+  /* ---- Snug: menu bar demo ---- */
   var bar = document.getElementById('menubar');
   if (bar) {
     var arrow = bar.querySelector('.arrow');
@@ -78,7 +78,7 @@
     ['Home', '/', 'page'],
     ['PrepTen', '/prepten/', 'project'],
     ['Timer', '/timer/', 'project'],
-    ['Tuck', '/tuck/', 'project'],
+    ['Snug', '/snug/', 'project'],
     ['Telegram', 'https://t.me/abdullahsenglish', 'link'],
     ['Instagram', 'https://www.instagram.com/abdullahsenglish/', 'link'],
     ['LinkedIn', 'https://www.linkedin.com/in/abdulloh-kholikov/', 'link'],

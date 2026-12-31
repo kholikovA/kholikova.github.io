@@ -89,7 +89,7 @@ a.pt:hover { background: #7556ff; border-color: #7556ff; }
 .loc { justify-content: space-between; }
 .loc b { font: 500 40px/1 var(--mono); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
 
-/* menu bar (home preview + Tuck demo) */
+/* menu bar (home preview + Snug demo) */
 .menubar { display: flex; align-items: center; justify-content: flex-end; gap: 16px; height: 44px; padding: 0 16px; background: #0b0b0b; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; font-size: 14px; white-space: nowrap; }
 .menubar svg { width: 17px; height: 17px; fill: var(--text); flex: none; }
 .tucked { display: flex; gap: 16px; overflow: hidden; max-width: 160px; opacity: 1; transition: max-width 0.4s ease, opacity 0.25s ease, margin 0.4s ease; }

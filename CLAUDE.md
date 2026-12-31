@@ -1,6 +1,6 @@
 # kholikova.github.io: working rules for Claude
 
-Abdulloh's personal site: a static page per project (PrepTen, Tuck, Timer), served by
+Abdulloh's personal site: a static page per project (PrepTen, Snug, Timer), served by
 GitHub Pages from `main`. No build step, no framework, no dependencies. This repo is
 public: everything in it, this file included, can be read by anyone.
 
@@ -44,4 +44,4 @@ Show a picture of any visible change (laptop and phone width) before it goes liv
 ## Review
 
 Read the whole diff before pushing. Give Claude the goal, not the steps: "make the
-Tuck page explain the app in one screen", then let it check its own work.
+Snug page explain the app in one screen", then let it check its own work.

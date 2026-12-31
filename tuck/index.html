@@ -3,12 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tuck · Abdullah Kholikov</title>
-<meta name="description" content="Tuck: a free Mac app that hides menu bar icons behind one arrow. Download it and see how it works.">
-<meta property="og:title" content="Tuck · Abdullah Kholikov">
-<meta property="og:description" content="Tuck: a free Mac app that hides menu bar icons behind one arrow. Download it and see how it works.">
+<title>Snug · Abdullah Kholikov</title>
+<meta name="description" content="Abdullah Kholikov. Products, businesses and free tools I build.">
+<meta property="og:title" content="Snug · Abdullah Kholikov">
+<meta property="og:description" content="Abdullah Kholikov. Products, businesses and free tools I build.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://kholikova.github.io/tuck/">
+<meta property="og:url" content="https://kholikova.github.io/snug/">
+<meta http-equiv="refresh" content="0; url=/snug/">
+<link rel="canonical" href="https://kholikova.github.io/snug/">
+<meta name="robots" content="noindex">
 <meta name="theme-color" content="#101010">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e9e5da'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial,sans-serif' font-size='19' font-weight='700' text-anchor='middle' fill='%23141413'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
@@ -25,75 +28,12 @@
     </div>
   </nav>
 
-  <main>
-    <div class="grid">
-      <header class="t big s3 r2">
-        <a class="back" href="/#projects">← All projects</a>
-        <h1>Tuck</h1>
-        <p>A Mac app that hides the menu bar icons you don't need to see.</p>
-      </header>
-      <div class="t spec r2"><div><span class="lab">Status</span><b>Version 1.0, free</b></div><div><span class="lab">Platform</span><b>macOS 27, Apple silicon</b></div><div><span class="lab">Stack</span><b>Swift, AppKit, SwiftUI</b></div><div><span class="lab">Started</span><b>December 2026</b></div></div>
-      <section class="t s4" aria-label="Menu bar demo">
-        <span class="lab">Click the arrow to tuck the icons away.</span>
-        <div class="menubar end" id="menubar">
-          <div class="tucked" aria-hidden="true"><svg viewBox="0 0 18 18"><circle cx="9" cy="9" r="7"/></svg><svg viewBox="0 0 18 18"><rect x="2.5" y="2.5" width="13" height="13" rx="3.5"/></svg><svg viewBox="0 0 18 18"><path d="M9 2.2 16.4 15H1.6z"/></svg><svg viewBox="0 0 18 18"><path d="M9 1.5 16.5 9 9 16.5 1.5 9z"/></svg></div>
-          <button class="arrow" type="button" aria-expanded="true" aria-label="Hide icons"><span>›</span></button>
-          <svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="13.4" r="1.4"/><path d="M4.8 9.8a6 6 0 0 1 8.4 0M2.2 7.1a9.7 9.7 0 0 1 13.6 0" fill="none" stroke="#efede8" stroke-width="1.6" stroke-linecap="round"/></svg>
-          <svg viewBox="0 0 24 18" style="width:23px" aria-hidden="true"><rect x="1" y="4" width="19" height="10" rx="2.5" fill="none" stroke="#efede8" stroke-width="1.4"/><rect x="3" y="6" width="12" height="6" rx="1"/><rect x="21.2" y="7" width="1.8" height="4" rx=".9"/></svg>
-          <span class="time">Thu 14:02</span>
-        </div>
-      </section>
-      <section class="t txt s2">
-        <span class="lab">Why</span>
-        <h3>A quieter menu bar</h3>
-        <p>I wanted a menu bar that shows only what I actually use, from a tool that is cleaner than the existing ones and my own.</p>
-      </section>
-      <section class="t txt s2">
-        <span class="lab">How</span>
-        <h3>One arrow, three choices</h3>
-        <p>Each app's icon is always shown, behind the arrow, or never shown. Tuck does it with macOS's own "Allow in the Menu Bar" switches, so nothing is pushed off the bar and the <code>«</code> button never appears.</p>
-      </section>
-      <section class="t notes s4" id="install">
-        <span class="lab">Install</span>
-        <h3>Three steps</h3>
-        <ol>
-          <li>Download Tuck, unzip it and move it to Applications.</li>
-          <li>Open it. macOS blocks it the first time, because I have not paid Apple for a signing certificate. Go to System Settings &gt; Privacy &amp; Security and press Open Anyway.</li>
-          <li>In Tuck's window press Allow access. That is the one permission it needs: the folder where macOS keeps its menu bar switches.</li>
-        </ol>
-      </section>
-      <section class="t notes s4">
-        <span class="lab">Good to know</span>
-        <h3>What it does to your Mac</h3>
-        <ul>
-          <li>Tuck changes one thing: the on or off switch of the apps you chose, the same switch as in System Settings &gt; Menu Bar. Uninstall, in its About tab, puts every icon back.</li>
-          <li>It does not read your screen, move your pointer or go online.</li>
-          <li>The arrow starts at the left end of your icons. Hold ⌘ and drag it to where you want it; macOS remembers.</li>
-          <li>Wi-Fi, battery and macOS's other icons are not Tuck's to hide. Those are set in System Settings.</li>
-          <li>It is new and lightly tested, on macOS 27.3. Apple does not document the list Tuck uses, so a macOS update can stop it working until I fix it.</li>
-        </ul>
-      </section>
-      <section class="t notes s4">
-        <span class="lab">Build notes</span>
-        <h3>What macOS taught me</h3>
-        <ul>
-          <li>The first version moved other apps' icons by replaying a ⌘-drag and hid them by making the bar overflow. One restart put things in a different order and the arrow itself vanished.</li>
-          <li>macOS 27 shows a <code>«</code> button whenever icons overflow, even two of them. The only way to lose it is to never overflow the bar.</li>
-          <li>So I threw the dragging out. The version here needs no Accessibility permission and never touches the pointer.</li>
-        </ul>
-      </section>
-    </div>
-    <div class="grid foot">
-      <a class="t cta primary s2" href="https://github.com/kholikovA/tuck/releases/latest/download/Tuck.zip">
-        <span class="lab">Download</span>
-        <h3>Tuck 1.0 for Mac</h3>
-        <span class="go" aria-hidden="true">↓</span>
-      </a>
-      <a class="t cta s2" href="https://github.com/kholikovA/tuck">
-        <span class="lab">Source</span>
-        <h3>Code on GitHub</h3>
-        <span class="go" aria-hidden="true">↗</span>
-      </a>
+  <main class="grid">
+    <div class="t lost s4">
+      <span class="lab">Moved</span>
+      <h1>Tuck is now Snug</h1>
+      <p>The app has a new name and a new address.</p>
+      <a href="/snug/">Go to Snug</a>
     </div>
   </main>
   <footer>
